@@ -1,0 +1,482 @@
+.library-container {
+  background-color: #6c584c; /* Marrón Café Oscuro */
+  min-height: 100vh;
+  color: #f0ead2; /* Crema Suave */
+}
+
+/* Encabezado */
+.library-header {
+  background-color: #a98467; /* Café Avellana */
+  padding: 1.2rem 2rem;
+  border-bottom: 2px solid #4a3b32; /* Contorno muy oscuro */
+  box-shadow: 0 4px 12px rgba(74, 59, 50, 0.5);
+  text-align: left;
+}
+
+.libro-pe {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+
+.library-logo {
+  font-size: 1.4rem;
+  margin: 0;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #f0ead2; /* Texto en crema */
+  text-shadow: 0 0 10px rgba(240, 234, 210, 0.2);
+}
+
+/* Breadcrumbs (Migas de Pan) */
+.breadcrumbs-nav {
+  padding: 0.8rem 2rem;
+  background-color: #55443a; /* Variante profunda para contraste */
+  font-size: 0.85rem;
+  border-bottom: 1px solid #4a3b32;
+  text-align: left;
+}
+
+.bread-link {
+  color: #dde5b6; /* Verde Salvia Claro */
+  cursor: pointer;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.bread-link:hover {
+  color: #f0ead2; /* Cambia a crema al pasar el mouse */
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+.bread-active {
+  color: #f0ead2;
+  opacity: 0.7;
+  text-decoration: underline;
+  text-decoration-color: #f0ead2;
+  text-underline-offset: 5px;
+}
+
+.bread-separator {
+  color: #dde5b6;
+  margin: 0 0.2rem;
+}
+
+/* Layout General */
+.library-main {
+  padding: 2.5rem 2rem;
+  max-width: 100%;
+  margin: 0;
+}
+
+.section-title {
+  font-size: 1.6rem;
+  margin-bottom: 1.8rem;
+  font-weight: 600;
+  color: #f0ead2;
+  text-align: left;
+}
+
+.session-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.8rem;
+}
+
+/* Botón de Volver */
+.back-button {
+  background-color: #a98467;
+  border: 1px solid #4a3b32;
+  color: #f0ead2;
+  padding: 0.5rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.back-button:hover {
+  background-color: #dde5b6; /* Se ilumina en Salvia */
+  color: #6c584c; /* Texto oscuro para contraste */
+  border-color: #dde5b6;
+  font-weight: 600;
+}
+
+/* Vista 1: Grid de Categorías (Home) */
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.category-card {
+  background-color: #a98467;
+  padding: 2.5rem 1.5rem;
+  border-radius: 14px;
+  border: 1px solid #4a3b32;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  text-align: center;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+  border-color: #dde5b6;
+  box-shadow: 0 8px 24px rgba(74, 59, 50, 0.6);
+}
+
+.category-icon {
+  font-size: 2.8rem;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.category-card h3 {
+  font-size: 1.2rem;
+  margin: 0;
+  color: #f0ead2;
+}
+
+.card-footer {
+  color: #dde5b6;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-top: 1.2rem;
+}
+
+/* Vista 2: Grid de Libros */
+.books-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 2rem;
+}
+
+.book-card {
+  background-color: #a98467;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #4a3b32;
+  cursor: pointer;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+  text-align: left;
+}
+
+.book-card:hover {
+  transform: scale(1.02);
+  border-color: #dde5b6;
+}
+
+.book-cover {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  background-color: #6c584c;
+  opacity: 0.85;
+  transition: opacity 0.2s ease;
+}
+
+.book-card:hover .book-cover {
+  opacity: 1;
+}
+
+.book-info {
+  padding: 1rem;
+}
+
+.book-title {
+  margin: 0 0 0.4rem 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #f0ead2;
+  line-height: 1.3;
+}
+
+.book-author {
+  margin: 0;
+  color: #f0ead2;
+  opacity: 0.7;
+  font-size: 0.8rem;
+}
+
+.empty-message {
+  color: #f0ead2;
+  opacity: 0.6;
+  text-align: center;
+  margin-top: 4rem;
+  font-size: 0.95rem;
+}
+
+/* Vista 3: Detalle del Libro */
+.detail-container {
+  display: flex;
+  gap: 3rem;
+  background-color: #a98467;
+  padding: 2.5rem;
+  border-radius: 16px;
+  border: 1px solid #4a3b32;
+  text-align: left;
+}
+
+.detail-cover {
+  width: 260px;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.5);
+}
+
+.detail-info {
+  flex: 1;
+}
+
+.detail-info h2 {
+  font-size: 1.8rem;
+  color: #f0ead2;
+  margin: 0 0 0.5rem 0;
+}
+
+.detail-author {
+  font-size: 1rem;
+  color: #f0ead2;
+  opacity: 0.7;
+  margin: 0 0 1.2rem 0;
+}
+
+/* Badge de Categoría Premium */
+.category-badge {
+  display: inline-block;
+  background-color: rgba(221, 229, 182, 0.15); /* Verde Salvia translúcido */
+  color: #dde5b6;
+  border: 1px solid rgba(221, 229, 182, 0.3);
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+.book-description {
+  line-height: 1.7;
+  color: #f0ead2;
+  opacity: 0.9;
+  margin-bottom: 2rem;
+  font-size: 0.95rem;
+}
+
+.hero-banner-overlay {
+  position: relative;
+  width: 100%;
+  height: 600px;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  border: 1px solid #4a3b32;
+  padding-left: 20px;
+}
+
+.hero-bg-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.hero-dark-shadow {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(rgba(108, 88, 76, 0.4), rgba(74, 59, 50, 0.85));
+  z-index: 2;
+}
+
+.hero-text-card {
+  position: absolute;
+  z-index: 3;
+  background-color: rgba(169, 132, 103, 0.85); 
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(74, 59, 50, 0.6);
+  padding: 2.5rem;
+  border-radius: 14px;
+  max-width: 600px;
+  text-align: center;
+}
+
+.hero-text-card h2 {
+  font-size: 2rem;
+  color: #f0ead2;
+  margin: 0 0 0.8rem 0;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.hero-text-card p {
+  color: #f0ead2;
+  opacity: 0.9;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.library-footer {
+  background-color: #a98467; 
+  color: #f0ead2; 
+  border-top: 2px solid #4a3b32; 
+  padding: 3rem 2rem 1.5rem 2rem;
+  margin-top: 4rem; 
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr; 
+  gap: 3rem;
+  text-align: left;
+}
+
+.footer-section h3 {
+  font-size: 1.1rem;
+  color: #f0ead2;
+  margin-top: 0;
+  margin-bottom: 1.2rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.footer-description {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  opacity: 0.85;
+  max-width: 400px;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 0.8rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+  color: #dde5b6; 
+  transition: all 0.2s ease;
+}
+
+.footer-section ul li:hover {
+  color: #f0ead2;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.footer-section p {
+  font-size: 0.9rem;
+  margin: 0 0 0.8rem 0;
+  opacity: 0.85;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.social-icon {
+  font-size: 0.85rem;
+  background-color: #6c584c; 
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  cursor: pointer;
+  border: 1px solid #4a3b32;
+  transition: all 0.2s ease;
+}
+
+.social-icon:hover {
+  background-color: #dde5b6;
+  color: #6c584c;
+  border-color: #dde5b6;
+}
+
+
+.footer-bottom {
+  max-width: 1200px;
+  margin: 2.5rem auto 0 auto;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(74, 59, 50, 0.4); 
+  text-align: center;
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
+
+/* Ajustes Responsivos */
+@media (max-width: 768px) {
+  .detail-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1.5rem;
+  }
+  
+  .detail-cover {
+    width: 200px;
+    height: 300px;
+  }
+
+  .hero-banner-overlay {
+    height: 320px;
+  }
+  .hero-text-card {
+    margin: 0 1rem;
+    padding: 1.5rem;
+  }
+  .hero-text-card h2 {
+    font-size: 1.6rem;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr; 
+    gap: 2rem;
+    text-align: center;
+  }
+
+  .footer-logo {
+    justify-content: center;
+  }
+
+  .footer-description {
+    margin: 0 auto;
+  }
+
+  .footer-socials {
+    justify-content: center;
+  }
+
+}
