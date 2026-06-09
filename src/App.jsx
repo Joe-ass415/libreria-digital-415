@@ -42,7 +42,7 @@ export default function App() {
   return (
     <div className="library-container">
       <header className="library-header">
-        <h1 onClick={handleGoHome} className="library-logo"> <img src="public\libro_m.webp" alt="icono libro" className="libro-pe" /> Libreria Digital </h1>
+        <h1 onClick={handleGoHome} className="library-logo"> <img src="/libro.webp" alt="icono libro" className="libro-pe" /> Libreria Digital </h1>
       </header>
 
       <Breadcrumbs 
@@ -95,7 +95,7 @@ export default function App() {
           <div className="footer-content">
             <div className="footer-section about">
               <div className="footer-logo">
-                <img src="/libro_m.webp" alt="icono libro" className="libro-pe" />
+                <img src="/libro.webp" alt="icono libro" className="libro-pe" />
                 <span>Librería Digital</span>
               </div>
               <p className="footer-description">
